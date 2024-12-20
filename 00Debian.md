@@ -1,4 +1,4 @@
-Dwnload the netinstall iso for [64 bit](https://cdimage.debian.org/cdimage/release/current/amd64/iso-cd/debian-12.4.0-amd64-netinst.iso) or [32 bit](https://cdimage.debian.org/cdimage/release/current/i386/iso-cd/debian-12.4.0-i386-netinst.iso) and create a usb installation media (there are a lot of tools for this, [ventoy](https://www.ventoy.net/en/index.html) for example).
+Dwnload the netinstall iso for [64 bit](https://cdimage.debian.org/cdimage/release/current/amd64/iso-cd/debian-12.8.0-amd64-netinst.iso) or [32 bit](https://cdimage.debian.org/cdimage/release/current/i386/iso-cd/debian-12.8.0-i386-netinst.iso) and create a usb installation media (there are a lot of tools for this, [ventoy](https://www.ventoy.net/en/index.html) for example).
 
 Boot your pc from the pendrive and select the second option (Install)
 ![](https://raw.githubusercontent.com/wiki/Ronbinn/retrobuntu/Debianinstaller01.png)
