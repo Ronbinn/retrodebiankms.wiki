@@ -1,3 +1,6 @@
+Attract mode fails on debian kms. 
+https://github.com/oomek/attractplus/issues/82
+
 Install the compilation dependencies
 ```
 apt install debhelper pkgconf git libarchive-dev libavcodec-dev libavformat-dev libswresample-dev libavutil-dev libfontconfig-dev libfreetype6-dev libglu-dev libjpeg62-turbo-dev libxrandr-dev libopenal-dev libsfml-dev libswscale-dev libxinerama-dev libcurl4-openssl-dev libdrm-dev libgbm-dev cmake libudev-dev libvorbis-dev libflac-dev libgegl-dev xorg-dev
