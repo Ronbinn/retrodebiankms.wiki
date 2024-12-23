@@ -2,8 +2,8 @@
 ## Download and install it
 The easiest way to download and install it is doing it from their [github releases page](https://github.com/antonioginer/GroovyMAME/releases).
 ```
-wget https://github.com/antonioginer/GroovyMAME/releases/download/gm0226sr017s/groovymame64_0226.017s_linux.tar.bz2
-aunpack groovymame64_0226.017s_linux.tar.bz2
+wget https://github.com/antonioginer/GroovyMAME/releases/download/gm0272sr221d/groovymame_0272.221d_linux.tar.bz2
+aunpack groovymame_0272.221d_linux.tar.bz2
 mv groovymame /usr/local/bin/
 ```
 As this is just the executable, we will install original mame from repositories to get all the dependencies. Latest groovymame also needs xorg-dev package
