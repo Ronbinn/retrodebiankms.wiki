@@ -53,9 +53,9 @@ And https://wiki.debian.org/BuildADebianKernelPackage
 Alternativelly you can download and install these packages, patched and compiled from me. I've uploaded them to dropbox
 
 ```
-wget "https://www.dropbox.com/scl/fi/f92gp2sn9iz3ogahqr29y/linux-image-6.6.63-15khz_6.6.63-1_amd64.deb?rlkey=3lnd0wn8c5sqlpf95jptcq2a3&st=o02h24wd&dl=1" -O linux-image.deb
-wget "https://www.dropbox.com/scl/fi/gwvwvgdu5pxepl3qi8vs2/linux-headers-6.6.63-15khz_6.6.63-1_amd64.deb?rlkey=n8blgf80y2vhu3o2o2knklyhc&st=tteb8jqy&dl=1" -O linux-headers.deb
-wget "https://www.dropbox.com/scl/fi/93tqz73esy6gqsd3adlln/linux-libc-dev_6.6.63-1_amd64.deb?rlkey=xa1cygr9pfcy3ve1140tzegnl&st=8eqmbiwj&dl=1" -O linux-libc.deb
+wget "https://github.com/Ronbinn/retrodebiankms/releases/download/23_12_2024/linux-image-6.6.65-15khz_6.6.65-1_amd64.deb" -O linux-image.deb
+wget "https://github.com/Ronbinn/retrodebiankms/releases/download/23_12_2024/linux-headers-6.6.65-15khz_6.6.65-1_amd64.deb" -O linux-headers.deb
+wget "https://github.com/Ronbinn/retrodebiankms/releases/download/23_12_2024/linux-libc-dev_6.6.65-1_amd64.deb" -O linux-libc.deb
 sudo dpkg -i linux-image.deb
 sudo dpkg -i linux-headers.deb
 sudo dpkg -i linux-libc.deb
