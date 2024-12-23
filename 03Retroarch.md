@@ -13,9 +13,9 @@ make install
 
 Systemwide configuration file examples:
 
-For an ATI card, with native resolutions.
+**For an ATI card, with native resolutions.**
 
-/etc/retroarch.cfg
+``/etc/retroarch.cfg``
 ```
 menu_driver = "rgui"
 video_fullscreen = "true"
@@ -24,9 +24,9 @@ crt_switch_resolution_super = "1"
 system_directory = "~/bios_files"
 rgui_browser_directory = "~/ROMs"
 ```
-For an INTEL card, with super resolutions.
+**For an INTEL card, with super resolutions.**
 
-/etc/retroarch.cfg
+``/etc/retroarch.cfg``
 ```
 menu_driver = "rgui"
 video_fullscreen = "true"
@@ -36,9 +36,9 @@ system_directory = "~/bios_files"
 rgui_browser_directory = "~/ROMs"
 ```
 
-For an LCD monitor.
+**For an LCD monitor.**
 
-/etc/retroarch.cfg
+``/etc/retroarch.cfg``
 ```
 menu_driver = "rgui"
 video_fullscreen = "true"
