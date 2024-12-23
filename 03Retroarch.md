@@ -46,3 +46,6 @@ crt_switch_resolution = "0"
 system_directory = "~/bios_files"
 rgui_browser_directory = "~/ROMs"
 ```
+
+``crt_switch_resolution="4"`` option needs an extra file. ``/etc/switchres.ini``
+You can see all the options [here](https://github.com/antonioginer/switchres/blob/master/switchres.ini)
