@@ -11,35 +11,38 @@ make -j$(nproc)
 make install
 ```
 
-Systemwide configuration file example
+Systemwide configuration file examples:
+
+For an ATI card, with native resolutions.
 
 /etc/retroarch.cfg
 ```
 menu_driver = "rgui"
-system_directory = "~/retroarch/bios"
-libretro_directory = "~/retroarch/cores"
-overlay_directory = "~/retroarch/overlays"
-rgui_browser_directory = "~/retroarch/roms"
-crt_switch_hires_menu = "true"
+video_fullscreen = "true"
 crt_switch_resolution = "4"
 crt_switch_resolution_super = "1"
-crt_switch_resolution_use_custom_refresh_rate = "false"
-crt_video_refresh_rate = "60.000000"
-video_windowed_fullscreen = "false"
+system_directory = "~/bios_files"
+rgui_browser_directory = "~/ROMs"
+```
+For an INTEL card, with super resolutions.
+
+/etc/retroarch.cfg
+```
+menu_driver = "rgui"
 video_fullscreen = "true"
-video_fullscreen_x = "0"
-video_fullscreen_y = "0"
+crt_switch_resolution = "4"
+crt_switch_resolution_super = "2560"
+system_directory = "~/bios_files"
+rgui_browser_directory = "~/ROMs"
+```
 
-```
-Systemwide switchres configuration file example
+For an LCD monitor.
 
-/etc/switchres.ini
+/etc/retroarch.cfg
 ```
-monitor generic_15
-modeline_generation 1
-interlace 0
-doublescan 0
-dotclock_min 25.0
-interlace_force_even 0
+menu_driver = "rgui"
+video_fullscreen = "true"
+crt_switch_resolution = "0"
+system_directory = "~/bios_files"
+rgui_browser_directory = "~/ROMs"
 ```
-[This guide](https://www.internalpointers.com/post/build-binary-deb-package-practical-guide) shows how to create a deb package
